@@ -41,12 +41,12 @@ export const story = {
   // PAGE 1 — Opening
   // ---------------------------------------------------------------------------
   opening: {
-    greeting: "Hey, my favorite person!",
-    subheading: "I made something special for you...",
-    envelopeHint: "Tap the envelope to open",
-    revealTitle: "Happy 1 Month Anniversary!",
-    revealSubtitle: "A tiny universe of us, made just for you.",
-    cta: "Open Your Surprise",
+    greeting: "Hay My Biniii",
+    subheading: "Kali ini aku buatin kamu sesuatu",
+    envelopeHint: "Klik dong suratnyaaa",
+    revealTitle: "Selamat 1 Bulan Yaa sayaangg",
+    revealSubtitle: "Aku buat ini cuma buat kamuuu",
+    cta: "Buka surprisenyaaa",
   },
 
   // ---------------------------------------------------------------------------
@@ -54,58 +54,63 @@ export const story = {
   // ---------------------------------------------------------------------------
   ourStory: {
     eyebrow: "Chapter 01 · The Beginning",
-    title: "How It All Started",
+    title: "Dimana Semuanya Dimulai",
     intro:
-      "It started with one conversation that felt a little different from all the rest. Somewhere between the laughs and the late-night messages, everything quietly became warmer.",
+      "Kamu bukan seseorang yang baru dihidup aku, kamu ibarat lembaran buku yang sempat aku abaikan dulu.",
     milestones: [
       {
-        date: "Nov 20, 2026", // ← change to the day you first met
-        label: "The First Hello",
-        note: "The day my ordinary suddenly got a little brighter.",
+        date: "September, 2026", // ← change to the day you first met
+        label: "Pertemuan Kembali",
+        note: "Untungnya, semesta mempertemukan kita lagi ya sayang :)",
       },
       {
-        date: "Nov 26, 2026", // ← change to the day you got together
-        label: "The Day We Became Us",
-        note: "When 'you and me' became my favorite thing to say.",
+        date: "Oktober 31, 2026", // ← change to the day you got together
+        label: "Aku Beraniin Diri",
+        note: "Akhirnya kita break 'no contact' itu setelah 7 tahun.",
       },
       {
-        date: "Dec 26, 2026", // ← change to your anniversary date
-        label: "One Month Later",
-        note: "Thirty days of smiles, and I still get butterflies.",
+        date: "November 27, 2026", // ← change to your anniversary date
+        label: "Ketika Kita akhirnya jadi 'kita'",
+        note: "Aku akhirnya coba buat confess perasaan aku ke kamu.",
+      },
+      {
+        date: "Desember 27, 2026", // ← change to your anniversary date
+        label: "Sebulan Sama Kamu",
+        note: "Sebulan aku ga pernah seindah ini sebelum sebelumnya sayaanggg.",
       },
     ],
-    quote: "And somehow, one month feels like both a blink and a whole lifetime.",
+    quote: "Dan somehow, aku ngerasa sebulan berasa cepat dan indah secara bersamaan.",
   },
 
   // ---------------------------------------------------------------------------
   // PAGE 3 — A Month With You (Spotify Wrapped-style stats)
   // ---------------------------------------------------------------------------
   statsEyebrow: "Chapter 02 · Wrapped",
-  statsTitle: "30 Days, Countless Memories",
-  statsSubtitle: "A little data, a lot of feelings.",
+  statsTitle: "30 Hari, Memori Yang Gak Terhitung",
+  statsSubtitle: "wahhh banyak banget dehh pokoknyaaa",
   stats: [
     {
       number: 1,
-      label: "month together",
-      detail: "The best chapter I've ever lived.",
+      label: "Sebulan Bersama",
+      detail: "Aku udah ngerasain banyak hal indah sama kamu.",
       theme: "burgundy",
     },
     {
       symbol: "∞",
-      label: "countless reasons to smile",
+      label: "Always Buat Aku Senyum",
       detail: "Your laugh is still my favorite sound.",
       theme: "blush",
     },
     {
       symbol: "∞",
-      label: "endless memories",
-      detail: "And we've only just begun collecting them.",
+      label: "Memori Kita",
+      detail: "Kita selalu ngelakuin sesuatu yang akan kita inget selamanyaaa.",
       theme: "lavender",
     },
     {
       number: 1,
-      label: "person who makes my days better",
-      detail: "You. Always you. 🌷",
+      label: "Seseorang yang akan selalu aku cari-cari",
+      detail: "Kamu. Ya cuma kamu Namira Zaviola. 🌷",
       theme: "cream",
     },
   ] satisfies StoryStat[],
@@ -116,50 +121,50 @@ export const story = {
   // (JPG/PNG/WebP all work — just update `src` if you change the extension).
   // ---------------------------------------------------------------------------
   memoriesEyebrow: "Chapter 03 · The Album",
-  memoriesTitle: "Little Moments, Big Memories",
-  memoriesSubtitle: "Tap any photo to see it up close.",
+  memoriesTitle: "Ehh, ada sedikit dari isi galeri kita nihh",
+  memoriesSubtitle: "klik fotonya kalo mau liat fullnya.",
   memories: [
     {
-      src: "/images/memory-01.png",
-      caption: "The very first smile",
-      tag: "Day 01",
+      src: "/images/memory-01.jpeg",
+      caption: "First time potobooth masih malu",
+      tag: "",
       tall: true,
     },
     {
-      src: "/images/memory-02.png",
-      caption: "Our first coffee date",
-      tag: "Day 03",
+      src: "/images/memory-02.jpeg",
+      caption: "Fm after muterin gintung",
+      tag: "",
     },
     {
-      src: "/images/memory-03.png",
-      caption: "That walk we didn't want to end",
-      tag: "Day 07",
+      src: "/images/memory-03.jpeg",
+      caption: "Pap pertama dari kamu",
+      tag: "",
     },
     {
-      src: "/images/memory-04.png",
-      caption: "Late night talks",
-      tag: "Day 11",
+      src: "/images/memory-04.jpeg",
+      caption: "Koptree nih tiba tiba",
+      tag: "",
     },
     {
-      src: "/images/memory-05.png",
-      caption: "You, laughing at my joke",
-      tag: "Day 15",
+      src: "/images/memory-05.jpeg",
+      caption: "First flower ceunahh, semoga suka :)",
+      tag: "",
     },
     {
-      src: "/images/memory-06.png",
-      caption: "Little surprises",
-      tag: "Day 19",
+      src: "/images/memory-06.jpeg",
+      caption: "Blok emmm lagiiii",
+      tag: "",
       tall: true,
     },
     {
-      src: "/images/memory-07.png",
-      caption: "Golden hour with you",
-      tag: "Day 24",
+      src: "/images/memory-07.jpeg",
+      caption: "Photobooth favorit aku",
+      tag: "",
     },
     {
-      src: "/images/memory-08.png",
-      caption: "Still my favorite view",
-      tag: "Day 30",
+      src: "/images/memory-08.jpeg",
+      caption: "Laundry date",
+      tag: "",
     },
   ] satisfies Memory[],
 
@@ -167,43 +172,43 @@ export const story = {
   // PAGE 5 — Things I Love About You (tap each card to flip)
   // ---------------------------------------------------------------------------
   loveEyebrow: "Chapter 04 · Reasons",
-  loveTitle: "A Few Things I Love About You",
-  loveSubtitle: "Tap a card to uncover a little secret.",
+  loveTitle: "Beberapa hal yang aku suka dari kamu",
+  loveSubtitle: "Tap kartunya buat liat isinya.",
   loveNotes: [
     {
-      teaser: "Your smile",
+      teaser: "Senyum Kamu",
       reason:
-        "The way your whole face lights up when you laugh — it makes even the most ordinary day feel like something worth remembering.",
+        "Aku ga pernah nemu senyum seindah ini sebelumnya, senyum yang selalu buat aku kangen walaupun aku udah sering liatnya.",
       icon: "smile",
     },
     {
-      teaser: "Your heart",
+      teaser: "Hati Kamu",
       reason:
-        "You care so deeply about the people you love, and somehow you make me feel like I'm the luckiest person in the room.",
+        "Kamu yang seperhatian itu sama aku bikin aku ngerasa aku orang paling beruntung di duniaaa.",
       icon: "heart",
     },
     {
-      teaser: "Our little talks",
+      teaser: "Obrolan Kita",
       reason:
-        "Whether it's 2 minutes or 2 hours, talking to you always feels like coming home.",
+        "Apapun topiknya, dimanapun kita ngobrol, ngobrol sama kamu adalah moment yang selalu aku tunggu.",
       icon: "coffee",
     },
     {
-      teaser: "The way you listen",
+      teaser: "Cara Kamu Dengerin",
       reason:
-        "You make me feel truly heard, even when my words come out messy. That means more than you know.",
+        "Kamu selalu dengerin cerita atau keluh kesah aku walau kadang bikin kamu sendiri bingung HEHEHEHE.",
       icon: "star",
     },
     {
-      teaser: "Your quirks",
+      teaser: "Asbunnya Kamu",
       reason:
-        "Every tiny habit, every random thought, every silly inside joke — I adore all of it. Especially the parts only we get.",
+        "Walaupun aku selalu keliatan kesel kalo kamu ngomong 'apantat', sebenernya aku seneng tau sayangg digituin sama kamuu.",
       icon: "sparkles",
     },
     {
-      teaser: "Just being you",
+      teaser: "Jadi Diri Sendiri",
       reason:
-        "I don't need you to be anything else. Being exactly who you are is already my favorite thing in the world.",
+        "Kamu ga perlu jadi orang lain yaaa sayaanggg, aku selalu cinta sama kamu mau gimana pun mood kamu :).",
       icon: "flower",
     },
   ] satisfies LoveNote[],
@@ -212,21 +217,21 @@ export const story = {
   // PAGE 6 — Interactive Question
   // ---------------------------------------------------------------------------
   question: {
-    eyebrow: "One little question",
-    title: "Will you spend more months with me?",
+    eyebrow: "Satu Pertanyaan Terakhir",
+    title: "Bulan Selanjutnya Tetap Mau Sama Aku?",
     yesLabel: "YES ❤️",
     noLabel: "NO 💔",
     teases: [
-      "Nice try, but... 💕",
-      "Are you sure about that? 👀",
-      "Hmm, the YES button looks nicer ✨",
-      "Nope, not today! 😉",
-      "My heart says try again 💗",
-      "Catch it if you can~ 🏃‍♀️",
+      "IHHH macaacii ga mauu... 💕",
+      "Beneran no nihh? 👀",
+      "Hmm, keknya kamu salah klik deh ✨",
+      "Wopp, tak dapat tangkap! 😉",
+      "Kata hati aku coba lagi 💗",
+      "Masih gabisaaa~ 🏃‍♀️",
     ],
-    celebration: "YAYYY! Here's to more memories with you! ❤️",
-    celebrationSub: "Best answer ever. I'm so happy you're mine.",
-    continueLabel: "Continue",
+    celebration: "YAYYY! Terus sama aku ya dibulan berikutnya! ❤️",
+    celebrationSub: "Jawaban terbaik! I'm so happy you're mine.",
+    continueLabel: "Lanjuttt",
   },
 
   // ---------------------------------------------------------------------------
@@ -235,23 +240,23 @@ export const story = {
   // ---------------------------------------------------------------------------
   letter: {
     eyebrow: "Chapter 05 · From My Heart",
-    title: "A Little Letter For My Favorite Person",
+    title: "Sedikit Kata Buat 1 Bulan Kita",
     date: "One month in",
-    salutation: "My dearest you,",
+    salutation: "Buat Cantiknya Aku,",
     body: `Happy one month to us. 🌷
 
-I wanted to make you something that feels a little like us — soft, a little messy, full of little surprises, and made with so much love.
+Aku ga jago buat nulis surat panjang, tapi buat kamu pasti akan aku coba. Sama seperti hal lain, akan selalu aku usahakan buat kamu.
 
-This past month has been the gentlest reminder that the best things in life aren't grand gestures. They're the tiny moments: your messages in the morning, the way you laugh at the dumbest things, how comfortable it feels to just be quiet together, and the way you make me feel like I can be completely myself.
+Sebulan ini mengingatkan aku bahwa hal indah kadang selalu dateng tiba tiba. Dan juga hal indah bukan berarti ga ada naik turun di dalamnya, kita pernah debat, kamu marah, namun pada akhirnya kita selalu sama sama lagi.
 
-I'm so grateful you walked into my life. You make the ordinary feel magical, and you make the hard days feel a whole lot lighter. If I could bottle up how happy you make me, I'd keep it forever.
+Aku sangat bersyukur kamu datang di hidup aku sayangg, ga pernah aku bayangin sebelumnya gimana aku jalanin sisa tahun ini tanpa kamu. Dari random DM di sore-sore, sekarang kamu berarti banget buat aku.
 
-I don't know exactly what the next month holds, but I know I want to spend it with you. And the month after that. And all the little ones after those.
+Aku ga tau bagaimana bulan bulan kedepan akan berjalan, toh kita juga ga bisa ngeramal kan? Selalu temenin aku yaa sayaangg walau ada apapun di depan nanti, aku selalu percaya kamu bakal ada di sisi aku selamanyaaa.
 
 Thank you for being you. Thank you for being mine. Here's to us, always. ❤️`,
     signature: "Forever yours, ♡",
-    readAgainLabel: "Read Again",
-    skipLabel: "Show all",
+    readAgainLabel: "Baca Lagi",
+    skipLabel: "Lihat Semua",
   },
 
   // ---------------------------------------------------------------------------
@@ -260,16 +265,16 @@ Thank you for being you. Thank you for being mine. Here's to us, always. ❤️`
   // ---------------------------------------------------------------------------
   finale: {
     eyebrow: "The Final Chapter (For Now)",
-    title: "And this is just the beginning...",
+    title: "Dan ini semua baru awal...",
     subtitle:
-      "Happy 1st Month Anniversary. I can't wait to make more memories with you.",
+      "Happy sebulan sayangku. Aku ga sabar buat bulan seterusnya sama kamu.",
     slideshow: [
-      { src: "/images/memory-01.png", caption: "Where it all began" },
-      { src: "/images/memory-04.png", caption: "My favorite kind of night" },
-      { src: "/images/memory-07.png", caption: "Every moment with you" },
-      { src: "/images/memory-08.png", caption: "Here's to many more ♡" },
+      { src: "/images/memory-01.jpeg", caption: "Where it all began" },
+      { src: "/images/memory-04.jpeg", caption: "My favorite kind of night" },
+      { src: "/images/memory-07.jpeg", caption: "Every moment with you" },
+      { src: "/images/memory-08.jpeg", caption: "Here's to many more ♡" },
     ],
-    replayLabel: "Replay Our Story",
+    replayLabel: "Mulai dari awal",
     footerNote: "Made with all my love, just for you.",
   },
 };

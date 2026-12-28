@@ -71,7 +71,7 @@ export function MemoriesSlide() {
       </motion.div>
 
       <p className="mt-4 text-center text-[11px] text-burgundy/50">
-        {memories.length} little moments, one big feeling ♡
+        Dan masih banyak lagi ♡
       </p>
 
       <PhotoLightbox

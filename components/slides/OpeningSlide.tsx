@@ -41,10 +41,10 @@ export function OpeningSlide({ onStartMusic, onNext }: Props) {
         initial={{ opacity: 0, y: 18 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.65 }}
-        className="mb-4 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-[10px] font-bold tracking-[0.2em] text-blush uppercase backdrop-blur-md"
+        className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-[10px] font-bold tracking-[0.2em] text-blush uppercase backdrop-blur-md"
       >
         <Sparkles className="h-3.5 w-3.5 text-petal" />
-        One Month of Us
+        Untuk Satu Bulan Kita
         <Sparkles className="h-3.5 w-3.5 text-petal" />
       </motion.div>
 
@@ -100,7 +100,7 @@ export function OpeningSlide({ onStartMusic, onNext }: Props) {
           <Heart className="mb-1 h-4 w-4 fill-rose text-rose" />
           <span className="font-serif text-sm italic text-burgundy">To my favorite person</span>
           <span className="mt-0.5 text-[9px] font-semibold tracking-[0.18em] text-rose uppercase">
-            1 month of us ♡
+            Happy Sebulan Sayaangg ♡
           </span>
         </motion.div>
 
@@ -185,7 +185,7 @@ export function OpeningSlide({ onStartMusic, onNext }: Props) {
         </motion.button>
       </motion.div>
 
-      <p className="mt-auto pt-6 text-[10px] tracking-[0.18em] text-blush/40 uppercase">
+      <p className="mt-2 text-center text-[10px] tracking-[0.18em] text-blush/40 uppercase">
         made with love, just for you
       </p>
     </SlideShell>

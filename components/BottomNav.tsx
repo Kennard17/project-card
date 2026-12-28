@@ -59,7 +59,7 @@ export function BottomNav({
               {hint}
             </>
           ) : (
-            "swipe to explore"
+            "scroll ke bawah"
           )}
         </span>
 

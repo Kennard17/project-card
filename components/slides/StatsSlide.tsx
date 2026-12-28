@@ -70,7 +70,7 @@ export function StatsSlide() {
       </div>
 
       <p className="mt-4 text-center text-[11px] text-petal/70">
-        *officially unscientific, 100% from the heart ♡
+        100% dari hati aku ♡
       </p>
     </SlideShell>
   );

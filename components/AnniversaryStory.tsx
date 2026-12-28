@@ -124,8 +124,8 @@ export function AnniversaryStory() {
   const canNext = index < TOTAL_SLIDES - 1 && !(index === QUESTION_SLIDE && !questionAnswered);
 
   return (
-    <div className="flex min-h-[100dvh] w-full items-center justify-center bg-[radial-gradient(ellipse_at_50%_0%,#f7dce5_0%,#e9c9dc_55%,#c9a3c2_100%)] sm:p-5">
-      <div className="relative flex h-[100dvh] w-full max-w-[460px] flex-col overflow-hidden bg-cream sm:h-[min(92dvh,900px)] sm:rounded-[36px] sm:border sm:border-white/80 sm:shadow-[0_28px_80px_rgba(70,20,42,0.28)]">
+    <div className="flex min-h-[100dvh] w-full items-center justify-center bg-[radial-gradient(ellipse_at_50%_0%,#f7dce5_0%,#e9c9dc_55%,#c9a3c2_100%)]">
+      <div className="relative flex h-[100dvh] w-full max-w-[460px] flex-col overflow-hidden bg-cream sm:h-[min(100dvh,900px)]">
         <ProgressHeader
           current={index}
           tone={tone}
